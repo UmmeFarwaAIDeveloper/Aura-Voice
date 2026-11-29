@@ -1,0 +1,10 @@
+{
+  "name": "AuraVoice Ops",
+  "description": "Agentic Voice AI Operations & Appointment Concierge for telehealth and wellness clinics.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
