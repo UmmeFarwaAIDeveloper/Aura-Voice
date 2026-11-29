@@ -2,7 +2,7 @@
 
 **Real-Time Voice AI Reception & Clinic Operations Platform** built for **AuraWell Telehealth & Wellness Clinic**.
 
-AuraVoice Ops pairs a natural-sounding, bidirectional voice and chat concierge with a live clinic operations dashboard—handling caller lookup, 30-minute appointment scheduling, rescheduling, smart waitlist backfill, pre-visit symptom intake, priority safety escalations, and webhook event delivery in real time.
+AuraVoice Ops pairs a natural-sounding, bidirectional voice and chat concierge with a live clinic operations dashboard handling caller lookup, 30-minute appointment scheduling, rescheduling, smart waitlist backfill, pre-visit symptom intake, priority safety escalations, and webhook event delivery in real time.
 
 
 ## Key Features
@@ -115,7 +115,6 @@ Open **http://localhost:3000** in your browser.
 - API keys remain strictly on the server via `process.env.GEMINI_API_KEY` and are never bundled into browser code.
 - `.gitignore` excludes `.env*`, `node_modules/`, and build outputs.
 - Outbound `/api/webhook` requests validate public HTTP/HTTPS targets, block loopback/private/metadata IP ranges, and disable automatic redirects.
-- 
 Here you can check quick Demo: https://drive.google.com/file/d/101TSygZttBzViOhR6L_LpGe6NlBeA3XX/view?usp=drive_link
 
 
